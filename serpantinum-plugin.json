@@ -5,6 +5,8 @@
   "version": "0.3.0",
   "description": "Click a box and watch more burst out of it",
   "api": 1,
+  "tags": ["games", "fun"],
+  "authors": ["kleberzin245-GIT"],
   "contributes": {
     "settings": [
       {

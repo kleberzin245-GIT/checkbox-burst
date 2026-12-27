@@ -3,14 +3,14 @@
   "id": "seunome.checkbox-burst",
   "name": "Checkbox Burst",
   "version": "0.3.0",
-  "description": "Clique num quadrado e veja outros saltarem dele",
+  "description": "Click a box and watch more burst out of it",
   "api": 1,
   "contributes": {
     "settings": [
       {
         "key": "count",
         "type": "number",
-        "label": "Quadrados por clique",
+        "label": "Boxes per click",
         "default": 6,
         "min": 1,
         "max": 30

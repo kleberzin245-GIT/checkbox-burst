@@ -159,7 +159,7 @@ QuickActionTab {
         anchors.margins: plugin.s(12)
         spacing: plugin.s(10)
 
-        PluginText { text: root.total + " marcados" }
+        PluginText { text: root.total + " checked" }
 
         PluginNumber {
             settingKey: "count"
@@ -170,7 +170,7 @@ QuickActionTab {
         }
 
         PluginButton {
-            text: "Limpar"
+            text: "Clear"
             onClicked: root.clearAll()
         }
     }
